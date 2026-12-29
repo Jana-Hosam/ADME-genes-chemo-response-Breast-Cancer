@@ -1,0 +1,988 @@
+patient id,tissue,hr,her2,mp,pcr,arm,adjustment method,platform
+100899,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+102011,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+102212,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+103693,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+103939,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+104268,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+104384,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+105286,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+105513,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+109623,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+109874,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+111004,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+111344,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+111646,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+114087,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+115638,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+115987,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+116165,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+116603,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+117707,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+118307,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+119928,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+120422,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+122287,Breast cancer biopsy (pre-treatment),1,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+122579,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+123660,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL20078
+125130,Breast cancer biopsy (pre-treatment),0,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+125418,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+127791,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+128051,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+128675,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel,Linear Adjustment Factor,GPL20078
+130580,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+130892,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+131595,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+131961,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+132463,Breast cancer biopsy (pre-treatment),1,1,1,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+133650,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+136536,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL20078
+138027,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+138425,Breast cancer biopsy (pre-treatment),0,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+139973,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+142688,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+144302,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+145777,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+146033,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+146987,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+147139,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+148357,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+149654,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+150547,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+151980,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+152090,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel,ComBat Adjust,GPL20078
+152197,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+153327,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+156163,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+157270,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+159284,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+162562,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Trastuzumab,ComBat Adjust,GPL20078
+164468,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+165925,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+167271,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+168044,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+169918,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+172168,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+172366,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+174904,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+177795,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+179369,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+179568,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+180663,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+181442,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+182346,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+188700,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+194024,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+196024,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+196064,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+199115,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+199960,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+200222,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+201831,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+202535,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+203060,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+204939,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+208303,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+208650,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+209397,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+209967,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+212307,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+213328,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,Linear Adjustment Factor,GPL20078
+213672,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+213913,Breast cancer biopsy (pre-treatment),0,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+215932,Breast cancer biopsy (pre-treatment),0,1,1,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+218249,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+218503,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+219545,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+220471,Breast cancer biopsy (pre-treatment),0,1,1,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL20078
+220925,Breast cancer biopsy (pre-treatment),0,1,1,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+221375,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+221686,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+223030,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+227055,Breast cancer biopsy (pre-treatment),1,1,1,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+228192,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+229328,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+231633,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+233191,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+235995,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+236470,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+237158,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+239910,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+240035,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+240432,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+240957,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+241705,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+241998,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+242370,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+247641,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+250274,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+252748,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL20078
+253531,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+254060,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+254273,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+255577,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+257735,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+259899,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+261304,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+263143,Breast cancer biopsy (pre-treatment),0,1,1,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+264305,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+266509,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+266840,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL20078
+268937,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+269899,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+273691,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+275034,Breast cancer biopsy (pre-treatment),1,1,1,1,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+275626,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+277888,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+279902,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+280375,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+282777,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+283070,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+284443,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+285339,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+287961,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+289107,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+289420,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+290413,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+293142,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+294265,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+294739,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+296123,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+296841,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+299840,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+299962,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+300724,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+301289,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+301665,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+301968,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+303685,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+306401,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+309830,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+311316,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+311455,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+313243,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel,ComBat Adjust,GPL20078
+313672,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+317131,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+317402,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+317641,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+318293,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+318407,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+319324,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+320538,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+323721,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+324021,Breast cancer biopsy (pre-treatment),1,1,1,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+326202,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+326433,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+327917,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+328160,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+329076,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+329941,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+330134,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+332655,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+333145,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+335536,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+341238,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+342142,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+342959,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+342996,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+343898,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+345460,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+345483,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+345907,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+347516,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+349330,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+353318,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+355292,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+355942,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+356399,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+356431,Breast cancer biopsy (pre-treatment),0,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+356684,Breast cancer biopsy (pre-treatment),1,1,1,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+357034,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+361701,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+362150,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+363669,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+366120,Breast cancer biopsy (pre-treatment),1,1,1,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+369040,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+371528,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+375342,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+375954,Breast cancer biopsy (pre-treatment),0,1,1,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+376676,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+377460,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+378885,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+380972,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+383456,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+384830,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+391942,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+395249,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+396723,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+397505,Breast cancer biopsy (pre-treatment),1,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+399478,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+401215,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+402384,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+407539,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+408692,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL20078
+409288,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+410083,Breast cancer biopsy (pre-treatment),0,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+411008,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+411806,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+411950,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+412772,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+413211,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+413961,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+414256,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+414844,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+414971,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+416434,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+417474,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+418593,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+419590,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+421829,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+421917,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+422454,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+423979,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+424541,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+425173,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+429220,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+430441,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+431061,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+432114,Breast cancer biopsy (pre-treatment),1,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+435279,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+436371,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+437162,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+439489,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+442669,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+442981,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+446263,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+452703,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+453596,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+454808,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+455828,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel,ComBat Adjust,GPL20078
+456432,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+456506,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+458196,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+459311,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+460642,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+460812,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+462581,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+462582,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+462605,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+464547,Breast cancer biopsy (pre-treatment),1,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+465008,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+466267,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+467622,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+467686,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+472799,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+473365,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+473468,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+473505,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+474874,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+477994,Breast cancer biopsy (pre-treatment),1,1,1,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+478055,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+478655,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+483667,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+483910,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+484894,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+485637,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+489194,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+490023,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+490805,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+491779,Breast cancer biopsy (pre-treatment),1,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+492612,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+493472,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+493519,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+493775,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+494022,Breast cancer biopsy (pre-treatment),0,1,1,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+494296,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+494946,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+497010,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+498024,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+498985,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+500826,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+501303,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Trastuzumab,ComBat Adjust,GPL20078
+502486,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+503034,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+504838,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+506623,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+507249,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+509012,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+510543,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+515281,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+515284,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+516763,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+516834,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+517870,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+518000,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+518576,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+520986,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+521860,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+522140,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+524170,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+527581,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+528479,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+528833,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+530095,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+531988,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+532183,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+535415,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+535569,Breast cancer biopsy (pre-treatment),0,1,1,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+535779,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+536253,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+539876,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+539904,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL20078
+542392,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+543795,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+547405,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+547892,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+550157,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL20078
+550421,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+551795,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+552549,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+553012,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+554577,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+555214,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+559021,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+559263,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+563681,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+564701,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+567201,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+567907,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+568953,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+570685,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+570966,Breast cancer biopsy (pre-treatment),1,1,1,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+571276,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+571995,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+572016,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+572793,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+573605,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+574091,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+575457,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+580541,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+581180,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+584561,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+586091,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+586207,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+587604,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+587691,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+589502,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+590299,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+591079,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+591810,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+597873,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+597907,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+598835,Breast cancer biopsy (pre-treatment),0,1,1,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+601489,Breast cancer biopsy (pre-treatment),0,1,1,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+602451,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+604199,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+604326,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+607843,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+609151,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+609642,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+613961,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+614434,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+616994,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+618240,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+618717,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+618860,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+621179,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+622315,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+622688,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+623569,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+624777,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+625854,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+628788,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+628823,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+629371,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+629606,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,Linear Adjustment Factor,both
+631299,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+631337,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+635632,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+636424,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+637051,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+637566,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+639663,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+640043,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+641697,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+641977,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+644186,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+644609,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+646600,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+649198,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+651145,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+651401,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+652480,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+653325,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+653927,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL20078
+654021,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+654064,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+655128,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+655795,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel,Linear Adjustment Factor,GPL20078
+658541,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+660534,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+661730,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+663144,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+663197,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+664111,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+664658,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+666147,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+666715,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+668752,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+674897,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+676365,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+676630,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+677910,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+679787,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+683173,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+683457,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+683896,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+685182,Breast cancer biopsy (pre-treatment),1,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+685795,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+687288,Breast cancer biopsy (pre-treatment),0,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+687733,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+688291,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+688955,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+689076,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+689188,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+689452,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+689480,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+690089,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+690410,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+691753,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+692885,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+695521,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+700549,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+701790,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+703401,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+703455,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+705381,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+706169,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+706418,Breast cancer biopsy (pre-treatment),0,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+706639,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+711476,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel,ComBat Adjust,GPL20078
+712276,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+712785,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+712917,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+719713,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+721099,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+724293,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+724384,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+726940,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+727255,Breast cancer biopsy (pre-treatment),0,1,1,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+727804,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+728149,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+728287,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+729732,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+732137,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+733276,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+734997,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+735673,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+736721,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+738041,Breast cancer biopsy (pre-treatment),1,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+741535,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+745633,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+748583,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+748611,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel,ComBat Adjust,GPL20078
+752372,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+752469,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+753109,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+755914,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+759418,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+760011,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+760901,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+765773,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+767081,Breast cancer biopsy (pre-treatment),0,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+767934,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL20078
+768214,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+769972,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+771151,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+774840,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+778527,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+779739,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+780272,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+781642,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+783427,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel,ComBat Adjust,GPL20078
+783764,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+783771,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+786003,Breast cancer biopsy (pre-treatment),1,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+786480,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+786753,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+787415,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+788149,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+790397,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+791321,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+792181,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+792412,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+793155,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+793684,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+794128,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+795996,Breast cancer biopsy (pre-treatment),1,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+796558,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+797499,Breast cancer biopsy (pre-treatment),0,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+797639,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+798604,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+799149,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+800447,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+801641,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+802105,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+802308,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+803677,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+804233,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+804979,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+805136,Breast cancer biopsy (pre-treatment),0,1,1,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+808714,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+810965,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+815493,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+820348,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+820807,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+823618,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+824234,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Trastuzumab,ComBat Adjust,GPL20078
+824350,Breast cancer biopsy (pre-treatment),0,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+824512,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+825363,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+829491,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+830486,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+830958,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+831702,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+831848,Breast cancer biopsy (pre-treatment),0,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+832056,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+834418,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+839274,Breast cancer biopsy (pre-treatment),1,1,1,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+841336,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+843554,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+845079,Breast cancer biopsy (pre-treatment),1,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+845147,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+845783,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+846156,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+847272,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+847753,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+848003,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+848371,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+851223,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+851488,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+856159,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL20078
+857165,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+860243,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+860901,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+861745,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+862244,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+863161,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+865416,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+866660,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+870077,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+873686,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+875089,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+877463,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+879224,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+882538,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+882553,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+884011,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+884266,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+885871,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+887594,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+889721,Breast cancer biopsy (pre-treatment),0,1,1,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+890372,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+892390,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+893874,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+894673,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+895653,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+896621,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+896852,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+896939,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+898618,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+899381,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel,Linear Adjustment Factor,GPL20078
+899692,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL20078
+900959,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+901705,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+901807,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+905264,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+906795,Breast cancer biopsy (pre-treatment),1,1,1,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL20078
+910188,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+912836,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+913527,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+914968,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+916586,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+917762,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+918979,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+922872,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+923968,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+924071,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+924868,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+924895,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+928170,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+928446,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+928815,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+929391,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+929980,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL20078
+930903,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+934906,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+935460,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,Linear Adjustment Factor,GPL20078
+938719,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+940186,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+941926,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+943633,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+943879,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+947398,Breast cancer biopsy (pre-treatment),1,1,0,1,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+949444,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+950131,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel,Linear Adjustment Factor,GPL20078
+950742,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+953885,Breast cancer biopsy (pre-treatment),1,1,1,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+955035,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+960029,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+960490,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+962153,Breast cancer biopsy (pre-treatment),1,1,1,0,Paclitaxel + AMG 386 + Trastuzumab,ComBat Adjust,GPL20078
+962664,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,Linear Adjustment Factor,GPL20078
+963303,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL20078
+963604,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+965265,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+966016,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+970839,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+971492,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+974181,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+981461,Breast cancer biopsy (pre-treatment),1,1,0,0,T-DM1 + Pertuzumab,ComBat Adjust,GPL20078
+981664,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+982086,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+982505,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+983841,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+986734,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+987728,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL20078
+987914,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL20078
+987995,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+988665,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganetespib,ComBat Adjust,GPL20078
+990443,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Pembrolizumab,Linear Adjustment Factor,GPL20078
+991818,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+992609,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL20078
+995480,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+999264,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Pertuzumab + Trastuzumab,ComBat Adjust,GPL20078
+999733,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + MK-2206,ComBat Adjust,GPL20078
+107700,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL30493
+108939,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+108969,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+109980,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+111038,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+111674,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+111881,Breast cancer biopsy (pre-treatment),1,1,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+112606,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+117424,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+120001,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+122795,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL30493
+125385,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+127675,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+129837,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+129973,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+134526,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+139137,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+139771,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+141782,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+145513,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL30493
+151230,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+151481,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+153880,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+154293,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+155171,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+157463,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+159352,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL30493
+160120,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+166412,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+166782,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+169536,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+172283,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+174903,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+178649,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+178815,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+180027,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+181819,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel,ComBat Adjust,GPL30493
+183831,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + MK-2206,ComBat Adjust,GPL30493
+188091,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+188511,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+190224,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+192548,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+197942,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+198891,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+201873,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+202539,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel,ComBat Adjust,GPL30493
+202956,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+203254,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL30493
+208265,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+211408,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+220664,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+222135,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+223526,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+225836,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+227832,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+227881,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+228340,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+229144,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+229824,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+233832,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+233962,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+234272,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+234723,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+238790,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+239061,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL30493
+243836,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+245655,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+246134,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+248255,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL30493
+255078,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+255388,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL30493
+255535,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+259206,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+262131,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+264678,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+267306,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+273745,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+277848,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+282082,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL30493
+282644,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+284355,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+284593,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL30493
+286984,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL30493
+287300,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+291515,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+294176,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+298101,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL30493
+299364,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+303947,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+306127,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+307659,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+316996,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+318438,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+318569,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+327133,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+327142,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+331192,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+335091,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+340186,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+345574,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+348009,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+349225,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+349639,Breast cancer biopsy (pre-treatment),1,1,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+350331,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+357017,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+360937,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+362993,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+367682,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+373346,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+373672,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+374106,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+374121,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+375455,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+378401,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+380239,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+380769,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+382853,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+386664,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+388581,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+395076,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL30493
+395379,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+402265,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+405717,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+406190,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+411684,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+414286,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL30493
+415039,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+417654,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+420523,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+422013,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+422450,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+423619,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+426106,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL30493
+427321,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+433144,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel,ComBat Adjust,GPL30493
+435313,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+437968,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+442637,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+443444,Breast cancer biopsy (pre-treatment),0,1,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+443708,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+451482,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+451816,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+460776,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel,ComBat Adjust,GPL30493
+461824,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+477816,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+478484,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+479417,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+484867,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+489504,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL30493
+489973,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+491526,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+495440,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+496205,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+507198,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+511851,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL30493
+515105,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+515141,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+515565,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+517446,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+519738,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+520258,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+520471,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL30493
+527320,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+531672,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+539291,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+540539,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+541165,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+549172,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+552313,Breast cancer biopsy (pre-treatment),0,1,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+553141,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+563856,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+564234,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+566011,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+568331,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+570148,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+570380,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+572235,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+572444,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+572731,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+573586,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+573881,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+573919,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL30493
+575372,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+578975,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + MK-2206,ComBat Adjust,GPL30493
+579881,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+580632,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL30493
+581648,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+587388,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+590220,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + MK-2206,ComBat Adjust,GPL30493
+591180,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+592535,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+596079,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+596458,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+597253,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+598798,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+600536,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+602943,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL30493
+604380,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+605713,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+607047,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+611662,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+613188,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+614044,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+615873,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel,ComBat Adjust,GPL30493
+622078,Breast cancer biopsy (pre-treatment),0,1,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+623086,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+625800,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+627118,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+627981,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel,ComBat Adjust,GPL30493
+628692,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+629210,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+630758,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+632408,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+635862,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+637752,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+640463,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+640927,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+641246,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+646233,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+650589,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+651541,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+654956,Breast cancer biopsy (pre-treatment),0,1,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+655703,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+660915,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+663467,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+666450,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+672734,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL30493
+676048,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+677915,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+680881,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + MK-2206,ComBat Adjust,GPL30493
+683374,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+685753,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+697098,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+697871,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+698094,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+706943,Breast cancer biopsy (pre-treatment),0,1,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+708387,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+709559,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+714205,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+720065,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+723918,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+725455,Breast cancer biopsy (pre-treatment),0,1,1,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+726091,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+726381,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+728182,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+728714,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+729270,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+733962,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+742477,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+746265,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+746731,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+749097,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+756412,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+765671,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+766301,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+766967,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + Ganitumab,ComBat Adjust,GPL30493
+771443,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL30493
+771813,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+775346,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+778020,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+781335,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+782334,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+783578,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+789497,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+790070,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+790722,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+791944,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+794428,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+797427,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+800710,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+802778,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+803514,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+809037,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+809649,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+812089,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+814299,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+815421,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+819622,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+828199,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+833536,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+835137,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL30493
+835658,Breast cancer biopsy (pre-treatment),1,0,1,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+836114,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+836983,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+840501,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+845663,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+849605,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+851180,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+859699,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+872188,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+876511,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+883696,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+883886,Breast cancer biopsy (pre-treatment),0,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+885590,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+889049,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Trastuzumab,ComBat Adjust,GPL30493
+889225,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+890414,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel,ComBat Adjust,GPL30493
+891645,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+894128,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+894491,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+903880,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+904269,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+906042,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel,ComBat Adjust,GPL30493
+910706,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+913225,Breast cancer biopsy (pre-treatment),1,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+916645,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel,ComBat Adjust,GPL30493
+920479,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+922433,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+924812,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+925691,Breast cancer biopsy (pre-treatment),0,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+930172,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+930853,Breast cancer biopsy (pre-treatment),1,0,0,1,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+932200,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+934459,Breast cancer biopsy (pre-treatment),0,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+941191,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+942017,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel,ComBat Adjust,GPL30493
+944419,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+944536,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+946927,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL30493
+953262,Breast cancer biopsy (pre-treatment),1,0,1,0,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+955953,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL30493
+957408,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+959366,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+960963,Breast cancer biopsy (pre-treatment),1,1,0,0,Paclitaxel + MK-2206 + Trastuzumab,ComBat Adjust,GPL30493
+961350,Breast cancer biopsy (pre-treatment),0,1,0,1,Paclitaxel + Neratinib,ComBat Adjust,GPL30493
+962472,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+962827,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL30493
+972307,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+973837,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + Ganitumab,ComBat Adjust,GPL30493
+974618,Breast cancer biopsy (pre-treatment),0,0,0,1,Paclitaxel + AMG 386,ComBat Adjust,GPL30493
+988443,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+994987,Breast cancer biopsy (pre-treatment),1,0,0,0,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
+997702,Breast cancer biopsy (pre-treatment),0,0,1,1,Paclitaxel + ABT 888 + Carboplatin,ComBat Adjust,GPL30493
