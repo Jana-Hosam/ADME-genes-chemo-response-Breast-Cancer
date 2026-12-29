@@ -64,8 +64,8 @@ See [`data/README.md`](data/README.md) for exact download steps.
 ## Reproducing the analysis
 
 ```bash
-git clone https://github.com/<your-username>/ispy2-adme-pcr.git
-cd ispy2-adme-pcr
+git clone https://github.com/Jana-Hosam/ADME-genes-chemo-response-Breast-Cancer.git
+cd ADME-genes-chemo-response-Breast-Cancer
 pip install -r requirements.txt
 ```
 
