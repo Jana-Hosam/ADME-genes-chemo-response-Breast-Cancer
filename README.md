@@ -1,4 +1,4 @@
-# ADME gene expression and response to neoadjuvant chemotherapy in breast cancer
+# Predictive Value of Intratumoral Drug Transport and Metabolism Genes in Neoadjuvant Breast Cancer Therapy: Analysis of the I-SPY 2 Trial and Four Validation Cohorts
 
 Of 37 drug-handling (ADME) genes screened against pathologic complete response (pCR),
 **SLC31A1** and **CBR3** were associated with higher odds of response in HR-positive breast
@@ -14,13 +14,13 @@ Jana Hosam Abd El Wahab · Student ID 241000888 · Bioinformatics, Nile Universi
 
 Most patients with HR-positive, HER2-negative breast cancer receive neoadjuvant chemotherapy,
 yet only about 10% achieve pCR. Genes governing drug absorption, distribution, metabolism and
-excretion determine how much active drug reaches a cell, but their expression inside the tumour
+excretion determine how much active drug reaches a cell, but their expression inside the tumor
 has not been screened systematically against response.
 
 Three questions were asked:
 
 1. Which ADME genes differ between responders and non-responders?
-2. Do those differences survive adjustment for tumour subtype and treatment?
+2. Do those differences survive adjustment for tumor subtype and treatment?
 3. Does any surviving association replicate in independent patients?
 
 ## Main results
@@ -28,7 +28,7 @@ Three questions were asked:
 | Finding | Detail |
 |---|---|
 | Crude associations | 12 of 36 genes (FDR < 0.05) |
-| After adjustment | 3 of 12 survive — most crude signal was tumour subtype |
+| After adjustment | 3 of 12 survive — most crude signal was tumor subtype |
 | Full panel, 5 cohorts | 9 of 35 genes pass FDR correction |
 | After adjustment in both cohorts | **SLC31A1** and **CBR3** only |
 | Pooled SLC31A1 | OR 1.60 (1.32–1.94), n = 895, 131 responders, I² = 0% |
@@ -99,8 +99,8 @@ requirements.txt            package versions
 
 ## Limitations
 
-Bulk tumour mRNA is a distant proxy for protein activity and drug exposure, and cannot separate
-tumour cells from stroma. Expression was measured once, before treatment. Pooled estimates are
+Bulk tumor mRNA is a distant proxy for protein activity and drug exposure, and cannot separate
+tumor cells from stroma. Expression was measured once, before treatment. Pooled estimates are
 unadjusted by design; adjustment for grade and PAM50 was possible in one cohort only. All cohorts
 are retrospective. The +0.04 AUC gain is modest and does not constitute a clinical test.
 
