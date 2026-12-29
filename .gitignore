@@ -1,0 +1,9 @@
+# raw data is not redistributed
+data/*
+!data/README.md
+
+# notebook and python noise
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
